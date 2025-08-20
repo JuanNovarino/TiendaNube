@@ -11,7 +11,10 @@ header{
         justify-content: space-between;
         color:white;
         padding: 10px 40px;
-        height: 88px;    
+        height: 88px;  
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-content: center;  
 }
 
 .blanca{
@@ -28,7 +31,6 @@ padding-right: 125px;
 
 #LogoTiendaNube{
     height: 37px;
-    fill: white;
     filter:brightness(0) invert(1);
 }
 
@@ -71,9 +73,12 @@ padding-right: 125px;
 
 .NombreIndefinido{
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     justify-content: space-around;
+    padding-left: 100px;
+    padding-right: 100px;
 }
+    
 #ImagenInicio{
     margin-left: 137px;
     width: 630px;
@@ -87,12 +92,13 @@ padding-right: 125px;
     color: white;
 }
 
-.subtitulos18px{
+.subtitulos-medianos{
     font-size: 18px;
     color: white;
+    width: 523px;
 }
 
-#subtitulo14px{
+#subtitulo-pequeno{
     font-size: 14px;
     color: white;
 }
