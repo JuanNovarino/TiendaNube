@@ -225,3 +225,19 @@ header {
     justify-content: center;
 }
 
+#ImagenLikesComentario{
+    width: 523px;
+}
+
+#padding-section-6{
+    margin-left: 100px;
+}
+#tamaño-subtitulo{
+    width: 412px;
+    height: 67px;
+}
+
+#tamaño-subtitulo-mediano{
+    width: 396px;
+    height: 45px;
+}
