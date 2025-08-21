@@ -110,6 +110,8 @@ header {
 .centrado {
     display: flex;
     justify-content: center;
+    align-items: center;
+    flex-direction: row;
 }
 .subtitulos-medianos-blancos{
     font-size: 18px;
@@ -141,6 +143,7 @@ header {
     height: 132;
     font-size: 42px;
 }
+
 
 .input-boton {
     display: flex;
@@ -180,7 +183,7 @@ header {
     justify-content: space-between;
     flex-basis: 300px;
     flex-grow: 1;
-    transition: 0, 3;
+    transition: 0,3;
     border: 1px solid rgb(221, 230, 260);
     border-width: 2px;
     border-radius: 16px;
@@ -191,7 +194,7 @@ header {
 
 }
 
-#Contenedor-Tarjeta {
+.Contenedor-Tarjeta {
     display: flex;
     flex-wrap: wrap;
 }
@@ -209,16 +212,9 @@ header {
    margin-left: 100px;
 }
 
-.tarjetablanca-botones  {
-    display: flex;
-}
-
-
-
 .tarjeta-blanca{
     width: 467px;
     height:300px;
-    background-color: white;
     
 }
 
@@ -227,14 +223,5 @@ header {
     background-color: rgb(0, 80, 195);
     min-height: 95vh;
     justify-content: center;
-}
-
-#comillascss{
-    font-size: 24px;
-}
-#desconocido{
-    display: flex;
-    align-items: center;
-    flex-direction: row;
 }
 
